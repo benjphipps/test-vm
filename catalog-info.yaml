@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-vm
+  description: RHEL 9 VM provisioned by user:default/benjphipps
+  annotations:
+    argocd/app-name: vm-test-vm
+    argocd/instance-name: openshift-gitops
+    backstage.io/kubernetes-id: test-vm
+    backstage.io/kubernetes-namespace: demo-vms
+    rhdh.io/requested-by: 'user:default/benjphipps'
+spec:
+  type: resource
+  lifecycle: experimental
+  owner: 'user:default/benjphipps'
